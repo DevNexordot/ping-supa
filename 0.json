@@ -1,0 +1,4 @@
+{
+  "last_commit": "2026-12-17",
+  "details": "Just keep an eye on your email over time: GitHub typically disables scheduled workflows in repositories with no commits for 60 days, and sends a reminder beforehand with a quick link to re-enable it."
+}
